@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+sync_report.json

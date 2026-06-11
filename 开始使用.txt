@@ -1,0 +1,11 @@
+﻿NanoStereoSync — 双机 Nano 立体视频合成工具
+==========================================
+
+请先阅读「操作说明.md」
+
+快速开始：
+  1. pip install -r requirements.txt
+  2. 把 left.MP4 / right.MP4 放入 samples 文件夹
+  3. 运行 .\scripts\合成.ps1
+
+需要：Python 3.10+、FFmpeg

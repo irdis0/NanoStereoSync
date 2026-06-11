@@ -1,0 +1,12 @@
+请将两台 Nano 拍摄的素材放入本文件夹：
+
+  left.MP4   — 左眼
+  right.MP4  — 右眼
+
+然后在项目根目录运行：
+
+  .\scripts\合成.ps1
+
+合成结果将保存为：samples\output_sbs.mp4
+
+详细说明请阅读上级目录中的「操作说明.md」。
